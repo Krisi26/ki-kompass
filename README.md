@@ -6,6 +6,10 @@ KI-Kompass helps tax advisory teams assess AI readiness, prioritize a manageable
 
 ![KI-Kompass demonstration](media/demo-overview.jpg)
 
+## Try the live demo
+
+[Open KI-Kompass / AI Compass (DE / EN)](https://krisi26.github.io/ki-kompass/) · [Executive One-Pager (English PDF)](media/AI-Compass-Executive-Onepager_EN.pdf)
+
 ## Try it locally
 
 1. Download `index.html`.
@@ -13,7 +17,7 @@ KI-Kompass helps tax advisory teams assess AI readiness, prioritize a manageable
 3. Choose **Beispiel ansehen** to explore one of three fictional example practices, or **Schnellcheck starten** to begin an assessment.
 4. Save an optional project JSON file or export a PDF report for internal review.
 
-The user interface is currently in German. The HTML contains its CSS, JavaScript, fonts and PDF library. It is a standalone, editable source file.
+The user interface is bilingual: German and English. Choose DE or EN in the header to change languages. The HTML contains its CSS, JavaScript, fonts and PDF library. It is a standalone, editable source file.
 
 ## What it does
 
@@ -25,7 +29,7 @@ The user interface is currently in German. The HTML contains its CSS, JavaScript
 - Local project management, optional browser storage, JSON import/export and PDF reports.
 - Example profiles and local, rule-based conversation drafts.
 
-[Watch the 90-second reference film](media/KI-Kompass-Demo.mp4) (compressed preview). The reference film demonstrates an earlier pilot iteration of the same workflow. Any firm names, example values or results shown there are illustrative, not evidence of adoption. The community version uses generic sample labels and disables external AI calls.
+[Watch the 90-second reference film](media/KI-Kompass-Demo.mp4) (compressed preview). The film is in German and demonstrates an earlier pilot iteration of the same workflow. Any firm names, example values or results shown there are illustrative, not evidence of adoption. The community version uses generic sample labels and disables external AI calls.
 
 ## Privacy and limitations
 

@@ -1,3 +1,4 @@
+// Copyright (c) 2027 Kerstin Schrapf. SPDX-License-Identifier: GPL-3.0-only
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');

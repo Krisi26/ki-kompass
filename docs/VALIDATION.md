@@ -4,6 +4,8 @@
 
 `node tests/smoke.cjs` passed 11 checks: syntax of both inline scripts, no active network API in the application logic, separate storage key, unanswered and maximum assessment scores, example scoring, scenario and ROI arithmetic, worse-quality pilot result, paired totals, valid JSON import and invalid JSON rejection.
 
+The author reports that browser functionality and PDF export worked in a previous manual test of the original application. The sanitized Community Edition has not yet been independently tested in a live browser.
+
 This is a non-browser Node test using a small DOM stub. It does not prove a fully functioning browser interface, full security, accessibility, correctness of every input, or accurate PDF rendering.
 
 ## Privacy review

@@ -45,6 +45,10 @@ See [validation notes](docs/VALIDATION.md) for what has and has not been tested,
 
 ## Project status
 
-Private release candidate, prepared for open-source review. No external users, deployments, customer contracts, or measured adoption are claimed. Public release and selection of the proposed MIT license require the author's approval.
+Community Edition, initial open-source release. No external users, customer contracts, or measured adoption are claimed. See the validation notes for tested and untested behavior.
+
+## License
+
+The original application code and automated test code are licensed under [GNU GPL-3.0-only](LICENSE). Embedded third-party components retain their own licenses. The original logo, branding, illustrations, screenshot and demo film are excluded from the software license; see [asset rights](ASSET-RIGHTS.md).
 
 Maintainer: Kerstin Schrapf.

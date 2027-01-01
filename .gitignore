@@ -1,0 +1,10 @@
+# Private data and local credentials
+.env
+.env.*
+!.env.example
+*.local
+KI-Kompass-Projekte*.json
+KI-Kompass-Auswertung*.pdf
+KI-Kompass-Management-Summary*.pdf
+node_modules/
+.DS_Store
